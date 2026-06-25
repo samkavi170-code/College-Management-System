@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RMK College of Engineering and Technology</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+<nav class="navbar">
+<div class="logo">RMK College</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#facilities">Facilities</a></li>
+<li><a href="#admissions">Admissions</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>RMK College of Engineering and Technology</h1>
+<p>Empowering Students For A Better Future</p>
+<h3>Established in 2005</h3>
+
+<a href="#admissions" class="btn">Apply Now</a>
+<a href="#courses" class="btn">Explore Courses</a>
+</div>
+</section>
+
+<!-- About -->
+<section id="about">
+<h2>About Us</h2>
+<p>Leading institution providing quality education and innovation.</p>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+<div class="card"><h2 class="counter" data-target="5000">0</h2><p>Students</p></div>
+<div class="card"><h2 class="counter" data-target="120">0</h2><p>Faculty</p></div>
+<div class="card"><h2 class="counter" data-target="25">0</h2><p>Courses</p></div>
+<div class="card"><h2 class="counter" data-target="95">0</h2><p>Placement %</p></div>
+</section>
+
+<!-- Courses -->
+<section id="courses">
+<h2>Courses</h2>
+
+<div class="filters">
+<button onclick="filterCourse('all')">All</button>
+<button onclick="filterCourse('engineering')">Engineering</button>
+<button onclick="filterCourse('arts')">Arts</button>
+<button onclick="filterCourse('commerce')">Commerce</button>
+</div>
+
+<div class="course engineering">Computer Science</div>
+<div class="course engineering">Mechanical</div>
+<div class="course arts">English Literature</div>
+<div class="course arts">History</div>
+<div class="course commerce">B.Com</div>
+<div class="course commerce">BBA</div>
+</section>
+
+<!-- Facilities -->
+<section id="facilities">
+<h2>Facilities</h2>
+
+<div class="facility">📚 Library</div>
+<div class="facility">💻 Labs</div>
+<div class="facility">🏆 Sports</div>
+<div class="facility">🏠 Hostel</div>
+<div class="facility">🍽 Cafeteria</div>
+<div class="facility">📶 Wi-Fi</div>
+</section>
+
+<!-- Admissions -->
+<section id="admissions">
+
+<h2>Admissions</h2>
+
+<table id="feeTable">
+<thead>
+<tr>
+<th onclick="sortTable(0)">Course ↕</th>
+<th onclick="sortTable(1)">Duration ↕</th>
+<th onclick="sortTable(2)">Fee ↕</th>
+<th onclick="sortTable(3)">Seats ↕</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>CSE</td>
+<td>4 Years</td>
+<td>90000</td>
+<td>120</td>
+</tr>
+
+<tr>
+<td>B.Com</td>
+<td>3 Years</td>
+<td>50000</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td>Computer Science</td>
+<td>4 Years</td>
+<td>90000</td>
+<td>120</td>
+</tr>
+
+<tr>
+<td>Mechanical</td>
+<td>4 Years</td>
+<td>85000</td>
+<td>90</td>
+</tr>
+
+<tr>
+<td>BBA</td>
+<td>3 Years</td>
+<td>60000</td>
+<td>80</td>
+</tr>
+
+<tr>
+<td>B.Com</td>
+<td>3 Years</td>
+<td>50000</td>
+<td>60</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery-container">
+
+<img src="images/campus1.jpg" alt="Campus">
+<img src="images/campus2.jpg" alt="Campus">
+<img src="images/library.jpg" alt="Library">
+<img src="images/lab.jpg" alt="Lab">
+<img src="images/sports.jpg" alt="Sports">
+<img src="images/hostel.jpg" alt="Hostel">
+
+</div>
+
+</section>
+<div id="lightbox">
+
+<img id="lightbox-img">
+
+</div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact">
+
+<h2>Contact Us</h2>
+<h3>Our Location</h3>
+
+<iframe
+src="https://www.google.com/maps?q=Chennai&output=embed"
+width="100%"
+height="300"
+style="border:0;border-radius:10px;">
+</iframe>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="text" placeholder="Subject" required>
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Kavinilavan | College Management System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
